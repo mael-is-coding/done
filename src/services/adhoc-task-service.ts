@@ -10,6 +10,13 @@ class AdHocTaskService {
 
         return AdHocTaskService.#instance;
     }
+
+    create() {
+        
+    }
 }
 
 
+const Service = AdHocTaskService.getInstance();
+
+export default Service;

@@ -1,3 +1,3 @@
-import Task from "./interface/Task";
+import Task from "./Task";
 
 export default class AdHocTask extends Task {}

@@ -11,17 +11,17 @@ export default function FloatingAddButton(
         onPress={callback}
         style={styles.pressable_area}
     >
-        <FontAwesome name="pencil" size={20} color={color ? color : "#fff" } style={styles.icon} />
+        <FontAwesome name="pencil" size={25} color={color ? color : "#fff" } style={styles.icon} />
     </Pressable>
 }
 
 const styles = StyleSheet.create({
     pressable_area: {
         position: 'absolute',
-        bottom: 20,
-        right: 20,
-        width: 40,
-        height: 40,
+        bottom: 40,
+        right: 40,
+        width: 65,
+        height: 65,
         display: 'flex',
         alignItems: 'center',
         backgroundColor: '#cc6dfc',
@@ -29,6 +29,6 @@ const styles = StyleSheet.create({
     },
 
     icon: {
-        padding: 10
+        padding: 20
     }
 })

@@ -4,7 +4,7 @@ import { Tabs } from 'expo-router';
 const ICON_SIZE=27
 
 export default function RootLayout() {
-  return <Tabs>
+  return <Tabs screenOptions={{tabBarActiveTintColor: '#cc6dfc'}}>
     <Tabs.Screen 
       name="index"
       options={{
