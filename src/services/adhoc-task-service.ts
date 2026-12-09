@@ -1,22 +1,12 @@
 
-class AdHocTaskService {
-
-    static #instance: AdHocTaskService;
+export default class AdHocTaskService {
+    static #instance: AdHocTaskService | null = null;
 
     static getInstance(): AdHocTaskService {
-        if (AdHocTaskService.#instance == null) {
+        if (!AdHocTaskService.#instance) {
             AdHocTaskService.#instance = new AdHocTaskService();
         }
 
         return AdHocTaskService.#instance;
     }
-
-    create() {
-        
-    }
 }
-
-
-const Service = AdHocTaskService.getInstance();
-
-export default Service;

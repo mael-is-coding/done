@@ -18,7 +18,7 @@ export default function StyledTextInput({i_title, i_placeholder, i_setState, mul
             editable={editable}
         />
     </View>
-}
+} 
 
 const style = StyleSheet.create({
     input_title: {
@@ -32,7 +32,7 @@ const style = StyleSheet.create({
     text_input: {
         position: 'relative',
         borderColor: '#cc6dfc',
-        borderWidth: 4
+        borderWidth: 2
     }
 })
 
